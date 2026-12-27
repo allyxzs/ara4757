@@ -1,0 +1,10 @@
+name: ara4757
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Improvisation Chronicler — theatre improvisation chronicler with timeline, milestones, notes and retrospective (ARA 4757, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4757:
+    main: src/main.cr
